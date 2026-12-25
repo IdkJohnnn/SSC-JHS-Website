@@ -1532,7 +1532,7 @@
                         <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm-1.2 14.3-3.5-3.5 1.4-1.4 2.1 2.1 4.9-4.9 1.4 1.4z" />
                       </svg>
                     </div>
-                    <p class="fb-meta">Posted Dec 24, 2026 · Facebook · Public</p>
+                    <p class="fb-meta">Posted recently · Facebook · Public</p>
                   </div>
                 </div>
                 <button type="button" id="copy-post-link-btn" class="btn-ghost focus-ring">Copy link</button>
@@ -1540,7 +1540,7 @@
 
               <div class="fb-body">
                 <p class="fb-copy">
-                  Greetings, JHS students! Stay connected with the <strong>Supreme Student Council - JHS</strong> through our new online student hub. Check here for our latest Facebook announcements, or reach out privately anytime through our Anonymous Reporting System and VoiceBox.
+                  Greetings, JHS students! Stay connected with the <strong>Supreme Student Council - JHS</strong> through our official website. Check here for our latest Facebook announcements, or reach out privately anytime through our Anonymous Reporting System and VoiceBox.
                 </p>
                 <p class="fb-copy-muted">
                   <em>Service. Statesmanship. Competence.</em> — Follow our Facebook page for live reminders and upcoming campus updates.
@@ -1585,7 +1585,7 @@
                 </svg>
               </span>
               <span>
-                <strong>Ready for GitHub Pages:</strong> Swap this preview card with Facebook’s official Page Plugin <code>&lt;iframe&gt;</code> embed or edit the text directly whenever a new post is uploaded.
+                <strong>Check our official Facebook page for more info.</strong>
               </span>
             </div>
           </div>
@@ -1650,7 +1650,7 @@
                 <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /><polyline points="15 3 21 3 21 9" /><line x1="10" y1="14" x2="21" y2="3" />
               </svg>
             </button>
-            <p class="cta-note">Placeholder button — ready to link to your Google Form URL</p>
+            <p class="cta-note">You will be redirected to the Anonymous Reporting System Google Form.</p>
           </div>
 
           <div class="triple-grid reveal delay-2">
@@ -1665,7 +1665,7 @@
             <article class="card mini-card card-interactive">
               <span class="step-num">2</span>
               <h2 class="mini-title">Trusted Review</h2>
-              <p class="mini-desc">Entries are reviewed confidentially by authorized SSC-JHS officers and the faculty adviser.</p>
+              <p class="mini-desc">Entries are reviewed confidentially by authorized SSC-JHS officers.</p>
             </article>
 
             <article class="card mini-card card-interactive">
@@ -1709,7 +1709,7 @@
                 <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" /><polyline points="15 3 21 3 21 9" /><line x1="10" y1="14" x2="21" y2="3" />
               </svg>
             </button>
-            <p class="cta-note">Placeholder button — ready to link to your Google Form URL</p>
+            <p class="cta-note">You will be redirected to the VoiceBox Google Form.</p>
           </div>
 
           <div class="triple-grid reveal delay-2">
@@ -1757,7 +1757,7 @@
     <footer class="site-footer">
       <div class="footer-inner">
         <p style="margin:0;">© 2026 <strong>Supreme Student Council - JHS</strong> · Binmaley Catholic School, Inc.</p>
-        <p style="margin:0;"><em>Trahe Nos Ad Te Maria</em> · Standalone &amp; GitHub Pages ready</p>
+        <p style="margin:0;"><em>Trahe Nos Ad Te Maria</em></p>
       </div>
     </footer>
   </div>
@@ -1790,21 +1790,21 @@
     const VIEWS = ["latest", "report", "voicebox"];
     const PLACEHOLDER_LINKS = {
       facebook: {
-        badge: "Facebook Placeholder",
-        title: "Link to Your Latest Facebook Post",
-        description: "Replace this URL with the Supreme Student Council - JHS Facebook page or latest post URL—or swap the preview card for the official Facebook Page Plugin embed.",
+        badge: "Notice",
+        title: "Official Facebook Page",
+        description: "You are now leaving to visit the official Supreme Student Council - JHS Facebook page.",
         url: "https://facebook.com/YOUR-SSC-JHS-PAGE"
       },
       report: {
-        badge: "Google Form Placeholder",
-        title: "Anonymous Reporting Google Form",
-        description: "Replace this button’s link with your Google Form URL. Make sure “Collect email addresses” and “Limit to 1 response” are turned off so reports remain anonymous.",
+        badge: "Notice",
+        title: "Anonymous Reporting System Google Form",
+        description: "You are now leaving to visit the official Anonymous Reporting System Google Form of the SSC-JHS.",
         url: "https://forms.gle/YOUR-SSC-JHS-REPORT-FORM"
       },
       voicebox: {
-        badge: "Google Form Placeholder",
+        badge: "Notice",
         title: "VoiceBox Google Form",
-        description: "Replace this button’s link with your VoiceBox Google Form URL so JHS students can anonymously submit suggestions, opinions, and concerns.",
+        description: "RYou are now leaving to visit the official VoiceBox Google Form of the SSC-JHS.",
         url: "https://forms.gle/YOUR-SSC-JHS-VOICEBOX-FORM"
       }
     };
@@ -1971,7 +1971,7 @@
     document.getElementById("modal-copy-url-btn").addEventListener("click", async () => {
       try {
         await navigator.clipboard.writeText(activePlaceholderUrl);
-        showToast("Placeholder URL copied!");
+        showToast("URL copied!");
       } catch {
         showToast("Copy the URL shown in the box.");
       }
